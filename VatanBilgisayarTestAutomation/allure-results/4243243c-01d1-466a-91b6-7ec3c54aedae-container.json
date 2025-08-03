@@ -1,0 +1,1 @@
+{"uuid":"4243243c-01d1-466a-91b6-7ec3c54aedae","name":"base.BaseTest.OpenBrowser","children":["2043f367-55b3-4139-8316-4804f9025e80"],"description":"","befores":[{"name":"OpenBrowser","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1754248409951,"stop":1754248416770}],"afters":[],"start":1754248409951,"stop":1754248416770}
